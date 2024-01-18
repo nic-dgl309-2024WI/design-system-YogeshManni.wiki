@@ -56,6 +56,9 @@ Alex is looking for a plant website that teaches about rare plants, connects wit
 * Social Media Links
 * Privacy Policy
  
+### Home
 
+*  Hero Section(An image or carousel)
+*  Featured
 
 
