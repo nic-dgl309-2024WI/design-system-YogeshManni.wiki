@@ -8,7 +8,10 @@
 ## User personas
 ## Mary Smith
 
-Mary Smith is a 35-year-old who loves gardening at home in the suburbs. She's into organic gardening and wants her garden to look nice and provide healthy food for her family. Mary is married and has two kids. Even though she's busy with work and family, she likes using computers and phones for online shopping. She sometimes finds it hard to get detailed info about plants, and she doesn't have much time for research. Outback Nursery can help Mary by making a website that's easy to use, sharing helpful tips about organic gardening, suggesting plants she might like, offering good deals sometimes, and being quick to answer any questions she has. Knowing what Mary likes and needs helps Outback Nursery make things just right for her gardening experience.
+Mary Smith is a 35-year-old who loves gardening at home in the suburbs. She's into organic gardening and wants her garden to look nice and provide healthy food for her family. Mary is married and has
+
+
+ two kids. Even though she's busy with work and family, she likes using computers and phones for online shopping. She sometimes finds it hard to get detailed info about plants, and she doesn't have much time for research. Outback Nursery can help Mary by making a website that's easy to use, sharing helpful tips about organic gardening, suggesting plants she might like, offering good deals sometimes, and being quick to answer any questions she has. Knowing what Mary likes and needs helps Outback Nursery make things just right for her gardening experience.
 
 ## Jim Carey
 
