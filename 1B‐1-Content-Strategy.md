@@ -28,3 +28,34 @@ Mary wants a gardening website that's easy to use, gives organic gardening tips,
 Jim needs a simple landscaping website with lots of unique, high-quality plants and detailed info for his outdoor projects.
 
 Alex is looking for a plant website that teaches about rare plants, connects with other plant lovers, and has a subscription for special plants.
+
+## Call to actions
+
+* [Local Market Expansion](https://www.outbacknursery.ca/)
+* [Improve online presence](https://www.outbacknursery.ca/)
+* [Increase online sales](https://www.outbacknursery.ca/)
+* [Enhance user experience on the website](https://www.outbacknursery.ca/)
+* [Build customer loyalty and engagement](https://www.outbacknursery.ca/)
+
+## Content outline
+### Universal Content
+
+1. Header
+
+* Logo
+* Home
+* Plant Catalog
+* Landscaping Services
+* Gardening Tips Blog
+* About Us
+* Contact Us
+
+2. Footer
+
+* Contact Information
+* Social Media Links
+* Privacy Policy
+ 
+
+
+
