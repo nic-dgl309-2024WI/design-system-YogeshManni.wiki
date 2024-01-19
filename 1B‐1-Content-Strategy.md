@@ -58,7 +58,46 @@ Alex is looking for a plant website that teaches about rare plants, connects wit
  
 ### Home
 
-*  Hero Section(An image or carousel)
-*  Featured
+* Hero Section(An image or carousel)
+* Featured Products or services
+* Testimonials
+* Gardening Tips and Advice
+* Newsletter Signup 
 
+### Plant Catalog
 
+* Search and filter options
+* Featured plants
+* Plant Categories
+* Individual Plant Listings
+
+### Landscaping Services
+
+* Introduction about landscaping
+* Services offered
+* Gallery
+* Client testimonials
+* Before and After photos
+* CTA's
+
+### Gardening Tips Blog
+
+* Introduction
+* Featured posts
+* Plant-Specific guides
+* Gardening Tools and Equipment
+
+### About Us
+
+* Overview of Nursery
+* Mission and Vision
+* Our Story
+* Team Members
+
+### Contact Us
+
+* Contact Form
+* Contact Information
+* Map
+* Business Hours
+* FAQ's
