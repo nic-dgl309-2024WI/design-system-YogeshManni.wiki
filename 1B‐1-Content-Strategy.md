@@ -31,11 +31,11 @@ Alex is looking for a plant website that teaches about rare plants, connects wit
 
 ## Call to actions
 
-* [Local Market Expansion](https://www.outbacknursery.ca/)
-* [Improve online presence](https://www.outbacknursery.ca/)
-* [Increase online sales](https://www.outbacknursery.ca/)
-* [Enhance user experience on the website](https://www.outbacknursery.ca/)
-* [Build customer loyalty and engagement](https://www.outbacknursery.ca/)
+* Local Market Expansion : [Discover Our New Location! Visit Our Expanded Store Today](https://www.outbacknursery.ca/)
+* Improve online presence : [Connect with Us Across Platforms! Follow, Like, and Share for Exclusive Updates](https://www.outbacknursery.ca/)
+* Increase online sales : [Shop Now and Enjoy Limited-Time Discounts! Your Next Purchase Awaits](https://www.outbacknursery.ca/)
+* Enhance user experience on the website : [Explore Our Improved Website! Seamless Navigation for a Better Shopping Experience](https://www.outbacknursery.ca/)
+* Build customer loyalty and engagement : [Join Our Loyalty Program Today! Earn Rewards with Every Purchase](https://www.outbacknursery.ca/)
 
 ## Content outline
 ### Universal Content
