@@ -1,3 +1,6 @@
+![Sitemap](https://github.com/nic-dgl309-2024WI/design-system-YogeshManni/assets/29475936/529b4c0d-0845-42fc-af8f-ac9915098b1b)
+![Details](https://github.com/nic-dgl309-2024WI/design-system-YogeshManni/assets/29475936/71b7043c-411e-4278-850c-36515408b930)
+![Main pages](https://github.com/nic-dgl309-2024WI/design-system-YogeshManni/assets/29475936/91821fe2-5650-4a7a-8888-2e7812f5ec8a)
 ![Homepage](https://github.com/nic-dgl309-2024WI/design-system-YogeshManni/assets/29475936/e28ff2c2-034d-4a1d-8668-f2be81fcd285)
 ![Plant Catalog](https://github.com/nic-dgl309-2024WI/design-system-YogeshManni/assets/29475936/0d1f13fe-0687-42a1-8d56-9ba04fd02881)
 ![Landscaping Services](https://github.com/nic-dgl309-2024WI/design-system-YogeshManni/assets/29475936/4194e121-5911-437b-9721-f041d6ee9893)
