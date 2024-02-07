@@ -62,7 +62,6 @@ Alex is looking for a plant website that teaches about rare plants, connects wit
 * Featured Products or services
 * Testimonials
 * Gardening Tips and Advice
-* Newsletter Signup 
 
 ### Plant Catalog
 
@@ -101,3 +100,4 @@ Alex is looking for a plant website that teaches about rare plants, connects wit
 * Map
 * Business Hours
 * FAQ's
+
