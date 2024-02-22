@@ -19,10 +19,10 @@
 9) Added namespace for classes where required.
 
 ## Feedback
-    The feedback provided to me was mostly about the fixing issues that I have corrected above like adding utility classes, fonts usage,  comments on html content blocks and CSS rulesets. 
+   The feedback provided to me was mostly about the fixing issues that I have corrected above like adding utility classes, fonts usage,  comments on html content blocks and CSS rulesets. 
 
 ## Revisions
-   Rectified all the issues that were pointed out during presentations. Went through the presentation checklist and corrected them one by one.
+   Rectified all the issues that were pointed out during presentations. Went through the presentation checklist and corrected them one by one. All revisions are same as the tasks written above.
 
 ## Reflection 
    From this module, I learned about color combinations, utility classes, BEM and namespaces. Instructions were clear and there wasn't any major difficulty that I faced.
