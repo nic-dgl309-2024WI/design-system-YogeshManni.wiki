@@ -19,11 +19,10 @@
 9) Added namespace for classes where required.
 
 ## Feedback
-   Slides pertained to me in context of duplicacy of components/sections in pages. 
+    The feedback provided to me was mostly about the fixing issues that I have corrected above like adding utility classes, fonts usage,  comments on html content blocks and CSS rulesets. 
 
 ## Revisions
-   I tried to remove any duplicating component which I thought were duplicating other content and were not necessary. I removed contact form from homepage which was already in the contact form.
+   Rectified all the issues that were pointed out during presentations. Went through the presentation checklist and corrected them one by one.
 
 ## Reflection 
-   I learned about developing sitemaps and developing strategies for websites. Was little bit confused about the sitemaps but got the idea later, other 
-    then that everything was clear and perfectly explained. 
+   From this module, I learned about color combinations, utility classes, BEM and namespaces.
