@@ -6,12 +6,13 @@
    * BEM Correction 
 
 ## Feedback
-   The feedback provided to me was mostly about the fixing issues that I have corrected above like - 
-   *  Adding utility classes.
+   During presentation following issues were found according to the checklist - 
+   *  Need to correct and add more utility classes for fonts and colors.
    *  Missing fonts usage.
    *  Missing Comments on html content blocks.
    *  Missing comments for CSS rulesets. 
    *  Need to add BEM Namespaces wherever missing.
+   *  Need to apply fonts to design system
 
 ## Revisions
    Rectified all the issues that were pointed out during presentations. Went through the presentation checklist and corrected them one by one. Further I corrected some other issue that I found by myself. Revisions made were - 
