@@ -25,4 +25,4 @@
    Rectified all the issues that were pointed out during presentations. Went through the presentation checklist and corrected them one by one.
 
 ## Reflection 
-   From this module, I learned about color combinations, utility classes, BEM and namespaces.
+   From this module, I learned about color combinations, utility classes, BEM and namespaces. Instructions were clear and there wasn't any major difficulty that I faced.
