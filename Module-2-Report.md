@@ -35,5 +35,7 @@
 
 9) Added namespace for classes where required.
 
+10) Added BEM naming convention where it was missing.
+
 ## Reflection 
    From this module, I learned about color combinations, utility classes, BEM and namespaces. Instructions were clear and there wasn't any major difficulty that I faced.
