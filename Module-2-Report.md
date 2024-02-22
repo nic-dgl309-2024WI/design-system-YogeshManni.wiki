@@ -19,7 +19,12 @@
 9) Added namespace for classes where required.
 
 ## Feedback
-   The feedback provided to me was mostly about the fixing issues that I have corrected above like adding utility classes, fonts usage,  comments on html content blocks and CSS rulesets. 
+   The feedback provided to me was mostly about the fixing issues that I have corrected above like - 
+   *  Adding utility classes.
+   *  Missing fonts usage.
+   *  Missing Comments on html content blocks.
+   *  Missing comments for CSS rulesets. 
+   *  Need to add BEM Namespaces wherever missing.
 
 ## Revisions
    Rectified all the issues that were pointed out during presentations. Went through the presentation checklist and corrected them one by one. All revisions are same as the tasks written above.
