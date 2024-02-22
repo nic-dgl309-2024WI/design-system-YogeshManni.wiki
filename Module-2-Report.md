@@ -1,1 +1,29 @@
-##
+# Report and project revisions
+## Tasks
+   1) Changed color theme by selecting different background, text and accent colors. I am going for a light greenish theme which will look better then the previous selected one. The plants images with slight green contrast will look good.
+
+2) Added utility class for each color and applied them to color swatches.
+
+3) Added multiple classes for colors that have different usage.
+
+4) Added text colors on color swatches to identify color combination and to see how the text color will look on each background.
+
+5) Described the usage of fonts in typography page.
+
+6) Applied selected fonts to the design system.
+
+7) Added comments for content blocks in html files
+
+8) Added comment for each ruleset in CSS files.
+
+9) Added namespace for classes where required.
+
+## Feedback
+   Slides pertained to me in context of duplicacy of components/sections in pages. 
+
+## Revisions
+   I tried to remove any duplicating component which I thought were duplicating other content and were not necessary. I removed contact form from homepage which was already in the contact form.
+
+## Reflection 
+   I learned about developing sitemaps and developing strategies for websites. Was little bit confused about the sitemaps but got the idea later, other 
+    then that everything was clear and perfectly explained. 
