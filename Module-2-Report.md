@@ -1,6 +1,22 @@
 # Report and project revisions
 ## Tasks
-   1) Changed color theme by selecting different background, text and accent colors. I am going for a light greenish theme which will look better then the previous selected one. The plants images with slight green contrast will look good.
+   * Typography Page and fonts
+   * Colors page (Swatches)
+   * Stylesheets correction
+   * BEM Correction 
+
+## Feedback
+   The feedback provided to me was mostly about the fixing issues that I have corrected above like - 
+   *  Adding utility classes.
+   *  Missing fonts usage.
+   *  Missing Comments on html content blocks.
+   *  Missing comments for CSS rulesets. 
+   *  Need to add BEM Namespaces wherever missing.
+
+## Revisions
+   Rectified all the issues that were pointed out during presentations. Went through the presentation checklist and corrected them one by one. Further I corrected some other issue that I found by myself. Revisions made were - 
+
+1) Changed color theme by selecting different background, text and accent colors. I am going for a light greenish theme which will look better then the previous selected one. Trees and plant images with slight green contrast will look good.
 
 2) Added utility class for each color and applied them to color swatches.
 
@@ -17,17 +33,6 @@
 8) Added comment for each ruleset in CSS files.
 
 9) Added namespace for classes where required.
-
-## Feedback
-   The feedback provided to me was mostly about the fixing issues that I have corrected above like - 
-   *  Adding utility classes.
-   *  Missing fonts usage.
-   *  Missing Comments on html content blocks.
-   *  Missing comments for CSS rulesets. 
-   *  Need to add BEM Namespaces wherever missing.
-
-## Revisions
-   Rectified all the issues that were pointed out during presentations. Went through the presentation checklist and corrected them one by one. All revisions are same as the tasks written above.
 
 ## Reflection 
    From this module, I learned about color combinations, utility classes, BEM and namespaces. Instructions were clear and there wasn't any major difficulty that I faced.
