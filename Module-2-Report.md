@@ -1,9 +1,9 @@
 # Report and project revisions
 ## Tasks
-   * Typography Page and fonts
-   * Colors page (Swatches)
-   * Stylesheets correction
-   * BEM Correction 
+   * Created the Typography Page by adding typefaces, fonts and its usage.
+   * Added Colors page by including color swatches that I will be using to develop the website.
+   * Designed the layout for every page of Website (Wireframes).
+   
 
 ## Feedback
    During presentation following issues were found according to the checklist - 
