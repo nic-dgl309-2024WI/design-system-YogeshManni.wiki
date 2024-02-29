@@ -2,7 +2,7 @@
 ## Tasks
    * Created the Typography Page by adding typefaces, fonts and its usage.
    * Added Colors page by including color swatches that I will be using to develop the website.
-   * Designed the layout for every page of Website (Wireframes).
+   * Designed the layout for every page of Website and created design system template for redesign of outback nursery website.
    
 
 ## Feedback
