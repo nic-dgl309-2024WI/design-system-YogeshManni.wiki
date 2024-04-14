@@ -1,0 +1,27 @@
+# Report and project revisions
+## Tasks
+   * Create various component pages for design system.
+   * Create Wireframes for Outback nursery's Homepage, Product page and Gardening tips page.
+   * Create html pages for Homepage, product and gardening tips pages of outback nursery.
+   * Fix all the errors from the feedback provided in presentation.
+   
+
+## Feedback
+   As per the feedback, following issues needs to be corrected - 
+   *  Add accordion and other components from design system in outback nursery website.
+   *  Complete design system by adding components pages as shown in side navbar.
+   *  Git commits should not be large.
+   *  Need to correct BEM in outback nursery homepage.
+   *  Rearrange Css files content.
+
+
+## Revisions
+   Rectified all the issues that were pointed out in feedback. Revisions made were - 
+
+1) Fixed carousel on outback nursery homepage for a consistent view on all the platforms.
+2) Added component pages such as Navbar, footer, accordion, Carousel etc in desing system.
+
+
+
+## Reflection 
+   From this module, I learned about usage of design system in developing a website and how to create various well responsive components using utility classes and with BEM methodology.
