@@ -19,7 +19,7 @@
    Rectified all the issues that were pointed out in feedback. Revisions made were - 
 
 1) Fixed carousel on outback nursery homepage for a consistent view on all the platforms.
-2) Added component pages such as Navbar, footer, accordion, Carousel etc in desing system.
+2) Added component pages such as Navbar, footer, accordion, Carousel, breadcrumb etc in desing system.
 3) Corrected BEM naming convention in various pages of Outback nursery and design system.
 
 
