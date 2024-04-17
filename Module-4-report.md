@@ -13,6 +13,7 @@
    *  Git commits should not be large.
    *  Need to correct BEM in outback nursery homepage.
    *  Rearrange Css files content.
+   *  No Testing Wiki page
 
 
 ## Revisions
@@ -22,6 +23,7 @@
    3) Corrected BEM naming convention in various pages of Outback nursery and design system.
    4) Added documentation content on design system homepage and made it well responsive.
    5) Added valid links in footer and Navbar that will redirect to its proper section or page rather then redirecting to same page.
+   6) HTML and CSS validation done. Desktop and Mobile View accessibility check also done and testing wiki page is created.
 
 ## Bonus Revisions
    1) Fixed layout of typography page by adding proper margins with media queries, before that some sections were overflowing with sidenavbar in desktop view on screens greater then 1200px.
