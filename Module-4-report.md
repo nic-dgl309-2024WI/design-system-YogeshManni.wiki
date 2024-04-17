@@ -20,7 +20,8 @@
    1) Fixed carousel on outback nursery homepage for a consistent view on all the platforms.  
    2) Added component pages such as Navbar, footer, accordion, Carousel, breadcrumb etc in desing system.
    3) Corrected BEM naming convention in various pages of Outback nursery and design system.
-
+   4) Added documentation content on design system homepage and made it well responsive.
+  
 ## Bonus Revisions
    1) Fixed layout of typography page by adding proper margins with media queries, before that some sections were overflowing with sidenavbar in desktop view on screens greater then 1200px.
 
